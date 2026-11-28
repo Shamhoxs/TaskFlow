@@ -5,7 +5,7 @@ using Core.Interfaces.UnitOfWork;
 using Infrastructure.Data;
 using Infrastructure.Repositories;
 
-namespace Infrastructure.UnitOfWork;
+namespace Infrastructure;
 
 public class UnitOfWork : IUnitOfWork
 {

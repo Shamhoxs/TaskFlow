@@ -1,3 +1,6 @@
+using Core.Interfaces.Services;
+using Core.Interfaces.UnitOfWork;
+using Core.Services;
 using Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -20,6 +23,9 @@ public static class ApplicationRegistration
             options.UseMySql(
                 connectionString,
                 ServerVersion.AutoDetect(connectionString)));
+  // Register Unit of Work
+        services.AddScoped<IUnitOfWork, UnitOfWork>();
+        services.AddScoped<IProjectService, ProjectService>();
 
         return services;
     }
