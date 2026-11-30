@@ -13,6 +13,8 @@ builder.Services.AddInfrastructure(builder.Configuration);
 
 var app = builder.Build();
 
+app.MapGet("/", () => "TaskFlow API is running!");
+
 // Enable Swagger
 // if (app.Environment.IsDevelopment())
 // {
